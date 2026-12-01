@@ -1,0 +1,22 @@
+# 数据集、模型权重、训练和实验输出（体积大，不进仓库）
+data/
+weights/
+outputs/
+runs/
+*.pt
+*.onnx
+
+# Python 虚拟环境和缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 密钥（DeepSeek API key 等）
+.env
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
