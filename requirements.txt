@@ -1,0 +1,5 @@
+# PyTorch 和 torchvision 先按 README 单独安装 CUDA 版，再安装下面这些
+ultralytics==8.4.224
+opencv-python==5.1.0.95
+pyserial==3.5
+openai==3.61.0
