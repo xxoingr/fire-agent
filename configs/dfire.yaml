@@ -1,0 +1,9 @@
+# D-Fire：训练和验证用官方 5 折交叉验证的第 1 折，测试用官方测试集。
+# 由 scripts/b5_prepare_dfire.py 生成。path 要写绝对路径：写相对路径时 Ultralytics 会接到它的 datasets_dir 后面。
+path: D:/claude/fire-agent/data/dfire_yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: smoke
+  1: fire
